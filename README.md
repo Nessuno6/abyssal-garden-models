@@ -1,8 +1,8 @@
-# Abyssal Garden: models
+﻿# Abyssal Garden: models
 
 Animated 3D models for [Abyssal Garden](https://github.com/Nessuno6/abyssal-garden), the endless procedural
-underwater world. In the game, **Models → Library** lists this repository and adds a model in one tap. You can also
-download a `.glb` from `models/` and add it with **Models → Add models**.
+underwater world. In the game, **Models â†’ Library** lists this repository and adds a model in one tap. You can also
+download a `.glb` from `models/` and add it with **Models â†’ Add models**.
 
 * `models/`: the game-ready files (binary glTF with skin and animations, textures embedded, at most 2048 px).
 * `blender/`: the Blender files they were exported from.
@@ -50,3 +50,8 @@ Clip names the game reacts to:
 A submarine interior is named `<submarine name>_interior` and is modelled in the hull's own frame, with marker empties
 (`pilot_seat`, `hatch`, `hatch_inside`, `sonar`, `lights_panel`, `power_panel`, `repair_panel`, `passenger_1..3`,
 `floor_min`, `floor_max`).
+
+## Contributors
+
+- **IlDea** ([@Nessuno6](https://github.com/Nessuno6))
+- **Antigravity** (AI coding assistant)
